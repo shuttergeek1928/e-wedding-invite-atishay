@@ -1,0 +1,99 @@
+.privacy {
+  min-height: 100dvh;
+  padding: clamp(1.5rem, 4vw, 3rem) var(--space-gutter) 4rem;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(201, 163, 106, 0.12), transparent 55%),
+    linear-gradient(180deg, rgba(42, 10, 18, 0.92), rgba(58, 15, 25, 0.96));
+}
+
+.privacy__header {
+  max-width: 46rem;
+  margin: 0 auto 1.5rem;
+  text-align: center;
+}
+
+.privacy__blessing {
+  font-family: var(--font-hindi);
+  color: var(--color-gold);
+  margin-bottom: 0.35rem;
+}
+
+.privacy__header h1 {
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  color: var(--color-gold-soft);
+  margin-bottom: 0.25rem;
+}
+
+.privacy__sub {
+  color: var(--color-muted);
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.05rem;
+}
+
+.privacy__back {
+  display: inline-block;
+  margin-top: 0.85rem;
+  color: var(--color-gold-soft);
+  font-size: 0.92rem;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s var(--ease);
+}
+
+.privacy__back:hover {
+  border-bottom-color: var(--color-gold);
+}
+
+.privacy__card {
+  max-width: 46rem;
+  margin-inline: auto;
+  border: 1px solid var(--color-line);
+  background: rgba(42, 10, 18, 0.9);
+  padding: clamp(1.4rem, 3.5vw, 2.25rem);
+  display: grid;
+  gap: 1.35rem;
+}
+
+.privacy__meta {
+  font-size: 0.88rem;
+  color: var(--color-muted);
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.privacy__section {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.privacy__section h2 {
+  font-size: clamp(1.25rem, 2.5vw, 1.45rem);
+  color: var(--color-gold);
+}
+
+.privacy__section p,
+.privacy__section li {
+  color: var(--color-ink);
+  font-size: 0.98rem;
+  line-height: 1.7;
+}
+
+.privacy__section ul {
+  padding-left: 1.25rem;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.privacy__link {
+  color: var(--color-gold-soft);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.privacy__footer {
+  max-width: 46rem;
+  margin: 1.5rem auto 0;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--color-muted);
+}

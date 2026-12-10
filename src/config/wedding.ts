@@ -339,19 +339,23 @@ export const weddingConfig = {
       ],
     },
     {
-      title: "Cousins / स्नेही स्वजन",
+      title: "Cousins & Partners/ स्नेही स्वजन",
       note: "Eagerly awaiting your presence",
       names: [
-        "Haily & Risha Anand",
-        "Somya & Yashika Tiwari",
+        "Haily & Risha",
+        "Somya & Yashika",
         "Jainick",
-        "Kavya & Kanvi",
-        "Shreya Tiwari",
+        "Kavya",
+        "Kanvi",
+        "Shreya",
         "Nusha",
         "Ridhika",
-        "Mohit & Rohit Vishwakarma",
+        "Mohit",
+        "Rohit",
         "Sarva",
         "Atharv",
+        "Sanchita & Ayush",
+        "Richa",
       ],
     },
   ],
@@ -373,6 +377,11 @@ export const weddingConfig = {
 
   footer: {
     message: "Join us in celebrating as we begin our forever.",
+  },
+
+  privacy: {
+    effectiveDate: "December 10, 2026",
+    contactEmail: "contact@atishay.in",
   },
 } as const;
 
